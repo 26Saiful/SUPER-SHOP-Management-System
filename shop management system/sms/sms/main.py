@@ -8,7 +8,7 @@ from report import generate_report
 from search import search_student
 
 
-# MAIN FUNCTION: Menu-driven program
+# MAIN FUNCTION: Menu-driven program   new comments
 def main():
     while True:
         print("\n" + "=" * 35)
